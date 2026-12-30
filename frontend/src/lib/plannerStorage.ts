@@ -398,6 +398,7 @@ function base64UrlToBytes(b64url: string): Uint8Array {
 export function encodeSharedTimetables(timetables: PlannerTimetable[]): string {
   const payload = {
     v: 1,
+    b: "24MIS",
     t: timetables.map((tt) => ({
       n: tt.name.slice(0, 40),
       m: tt.viewMode,

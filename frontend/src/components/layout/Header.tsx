@@ -58,11 +58,14 @@ const Header = () => {
           {/* Desktop Right Info & Controls */}
           <div className="hidden lg:flex items-center gap-4">
             <div className="text-right border-r border-white/20 pr-4">
-              <p className="text-xs font-bold text-white tracking-wide">
-                FALL SEMESTER
+              <p className="text-xs font-bold text-white tracking-wide flex items-center justify-end gap-1.5">
+                <span className="px-1.5 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-black tracking-wider">
+                  24 MIS
+                </span>
+                <span>WINTER SEMESTER 2026-27</span>
               </p>
               <p className="text-[11px] text-white/80">
-                Course Registration &amp; Timetable System
+                M.Tech Integrated Software Engineering • Exclusive Portal
               </p>
             </div>
 

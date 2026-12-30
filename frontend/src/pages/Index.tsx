@@ -155,11 +155,14 @@ const Index = () => {
         {/* Navy Header Strip */}
         <div className="vtop-header-gradient px-5 py-3 text-white flex flex-wrap items-center justify-between gap-3 border-b border-[#1b4b8a]">
           <div>
+            <span className="text-[11px] font-bold tracking-wider uppercase bg-amber-400 px-2 py-0.5 rounded text-slate-950 mr-2">
+              24 MIS Only
+            </span>
             <span className="text-[11px] font-bold tracking-wider uppercase bg-white/20 px-2 py-0.5 rounded text-white mr-2 border border-white/25">
               VTOP Academic Timetable System
             </span>
             <span className="text-xs text-white/90 font-medium">
-              Academic Session • Vellore Campus
+              Winter Semester 2026-27 • Vellore Campus
             </span>
           </div>
         </div>

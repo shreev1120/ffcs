@@ -223,7 +223,7 @@ const Sidebar = () => {
         <LogoIcon className="w-6 h-6 shrink-0" />
         <div className="min-w-0">
           <p className="text-[11px] font-bold text-[#1b4b8a] dark:text-blue-400 leading-tight">VTOP FFCS Engine</p>
-          <p className="text-[10px] text-slate-500 dark:text-slate-400 leading-tight">Clash-Free Optimizer</p>
+          <p className="text-[10px] text-slate-500 dark:text-slate-400 leading-tight">24 MIS Batch • Exclusive</p>
         </div>
       </div>
 

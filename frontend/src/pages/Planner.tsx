@@ -977,13 +977,16 @@ const Planner = () => {
       <div className="mb-4 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 rounded shadow-card p-5 border-l-4 border-l-[#2455a3]">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2 mb-1">
+            <div className="flex flex-wrap items-center gap-2 mb-1">
+              <span className="text-[10px] font-black px-2 py-0.5 rounded bg-amber-400 text-slate-950 uppercase tracking-wider">
+                24 MIS Batch
+              </span>
               <span className="text-[11px] font-bold text-[#2455a3] dark:text-blue-400 uppercase tracking-wider">
                 Interactive Grid Planner
               </span>
               <span className="text-slate-300 dark:text-slate-700">•</span>
               <span className="text-xs text-slate-500 dark:text-slate-400">
-                Multi-Timetable &amp; Share Ready
+                Winter Semester 2026-27
               </span>
             </div>
             <h1 className="text-2xl font-bold text-slate-900 dark:text-slate-100 leading-tight">
@@ -1503,7 +1506,7 @@ const Planner = () => {
             <h2 className="font-bold text-sm text-slate-900 dark:text-slate-100 flex items-center gap-2">
               <ListFilter className="w-4 h-4 text-[#2455a3] dark:text-blue-400" />
               <span>
-                Courses{" "}
+                24 MIS Courses{" "}
                 <span className="text-slate-500 dark:text-slate-400 font-semibold tabular-nums">
                   {courses.length} / {CURRICULUM_COURSES.length} selected
                 </span>
@@ -1897,7 +1900,7 @@ const Planner = () => {
               </span>
             </DialogTitle>
             <DialogDescription className="text-xs text-slate-500 dark:text-slate-400">
-              Pick a subject, click any free slot on the visual week picker (with 3 cr / 4 cr auto-pairing), or choose from uploaded Excel faculty offerings.
+              Pick a 24 MIS curriculum subject, click any free slot on the visual week picker (with 3 cr / 4 cr auto-pairing), or choose from uploaded Excel faculty offerings.
             </DialogDescription>
           </DialogHeader>
 
